@@ -783,16 +783,6 @@
       }
     },
     {
-      "game_id": "5864963",
-      "home": "Charlotte Eagles",
-      "away": "Charleston SC",
-      "start_time": "2027-02-13T11:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
-      }
-    },
-    {
       "game_id": "5862256",
       "home": "Queen City Mutiny FC",
       "away": "Carolina Core FC",
@@ -803,13 +793,13 @@
       }
     },
     {
-      "game_id": "5863988",
-      "home": "Charlotte Independence Soccer Club",
+      "game_id": "5864963",
+      "home": "Charlotte Eagles",
       "away": "Charleston SC",
-      "start_time": "2027-02-14T11:00:00Z",
+      "start_time": "2027-02-13T20:00:00Z",
       "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
+        "display": "Charlotte Eagles Soccer Complex - Field 3",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Charlotte%20Eagles%20Soccer%20Complex%2C%20Charlotte%2C%20NC"
       }
     },
     {
@@ -820,6 +810,16 @@
       "location": {
         "display": "TBD",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
+      }
+    },
+    {
+      "game_id": "5863988",
+      "home": "Charlotte Independence Soccer Club",
+      "away": "Charleston SC",
+      "start_time": "2027-02-14T14:00:00Z",
+      "location": {
+        "display": "Bailey Road Park - Field 1",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Bailey%20Road%20Park%2C%20Charlotte%2C%20NC"
       }
     },
     {
