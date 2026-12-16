@@ -616,10 +616,10 @@
       "game_id": "5864141",
       "home": "Charleston SC",
       "away": "Triangle United Soccer Association",
-      "start_time": "2027-01-16T11:00:00Z",
+      "start_time": "2027-01-16T18:00:00Z",
       "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charleston%2C%20SC"
+        "display": "Woodland High School - Stadium (Turf)",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Woodland%20High%20School%2C%20Dorchester%2C%20SC"
       }
     },
     {
@@ -1036,10 +1036,10 @@
       "game_id": "5864520",
       "home": "Fox Soccer Academy Carolinas",
       "away": "Triangle United Soccer Association",
-      "start_time": "2027-04-17T10:00:00Z",
+      "start_time": "2027-04-17T19:00:00Z",
       "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
+        "display": "Jennings Park - Field 4/Turf",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Jennings%20Park%20/Turf%2C%20Charlotte%2C%20NC"
       }
     },
     {
@@ -1173,6 +1173,16 @@
       }
     },
     {
+      "game_id": "5864867",
+      "home": "Charlotte Eagles",
+      "away": "Queen City Mutiny FC",
+      "start_time": "2027-05-15T17:00:00Z",
+      "location": {
+        "display": "Charlotte Eagles Soccer Complex - Field 3",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Charlotte%20Eagles%20Soccer%20Complex%2C%20Charlotte%2C%20NC"
+      }
+    },
+    {
       "game_id": "5862934",
       "home": "Carolina Core FC",
       "away": "Triangle United Soccer Association",
@@ -1186,16 +1196,6 @@
       "game_id": "5864013",
       "home": "Charlotte Independence Soccer Club",
       "away": "Fox Soccer Academy Carolinas",
-      "start_time": "2027-05-16T10:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
-      }
-    },
-    {
-      "game_id": "5864867",
-      "home": "Charlotte Eagles",
-      "away": "Queen City Mutiny FC",
       "start_time": "2027-05-16T10:00:00Z",
       "location": {
         "display": "TBD",
