@@ -1123,16 +1123,6 @@
       }
     },
     {
-      "game_id": "5862196",
-      "home": "Queen City Mutiny FC",
-      "away": "Fox Soccer Academy Carolinas",
-      "start_time": "2027-05-02T10:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
-      }
-    },
-    {
       "game_id": "5863927",
       "home": "Carolina Velocity FC",
       "away": "Carolina Core FC",
@@ -1150,6 +1140,16 @@
       "location": {
         "display": "TBD",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
+      }
+    },
+    {
+      "game_id": "5862196",
+      "home": "Queen City Mutiny FC",
+      "away": "Fox Soccer Academy Carolinas",
+      "start_time": "2027-05-02T13:00:00Z",
+      "location": {
+        "display": "Elon Park - Field 1",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Elon%20Park%2C%20Charlotte%2C%20NC"
       }
     },
     {
