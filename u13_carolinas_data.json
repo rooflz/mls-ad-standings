@@ -883,16 +883,6 @@
       }
     },
     {
-      "game_id": "5862880",
-      "home": "Carolina Core FC",
-      "away": "Charlotte Independence Soccer Club",
-      "start_time": "2027-03-14T10:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20High%20Point%2C%20NC"
-      }
-    },
-    {
       "game_id": "5864903",
       "home": "Charlotte Eagles",
       "away": "Carolina Velocity FC",
@@ -910,6 +900,16 @@
       "location": {
         "display": "Jennings Park - Field 4/Turf",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=Jennings%20Park%20/Turf%2C%20Charlotte%2C%20NC"
+      }
+    },
+    {
+      "game_id": "5862880",
+      "home": "Carolina Core FC",
+      "away": "Charlotte Independence Soccer Club",
+      "start_time": "2027-03-14T19:00:00Z",
+      "location": {
+        "display": "Phillips Park Soccer Complex Old Plank Rd, High Point, NC 27265",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Phillips%20Park%20Soccer%20Complex%20Old%20Plank%20Rd%2C%20High%20Point%2C%20NC%2027265%2C%20High%20Point%2C%20NC"
       }
     },
     {
