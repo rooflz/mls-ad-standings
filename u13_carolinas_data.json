@@ -633,16 +633,6 @@
       }
     },
     {
-      "game_id": "5864277",
-      "home": "Charleston SC",
-      "away": "Carolina Core FC",
-      "start_time": "2027-01-17T11:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charleston%2C%20SC"
-      }
-    },
-    {
       "game_id": "5864452",
       "home": "Lowcountry United",
       "away": "Triangle United Soccer Association",
@@ -650,6 +640,16 @@
       "location": {
         "display": "Bayview Soccer Complex - Field 1",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=Bayview%20Soccer%20Complex%2C%20Dorchester%2C%20SC"
+      }
+    },
+    {
+      "game_id": "5864277",
+      "home": "Charleston SC",
+      "away": "Carolina Core FC",
+      "start_time": "2027-01-17T18:00:00Z",
+      "location": {
+        "display": "Woodland High School - Stadium (Turf)",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Woodland%20High%20School%2C%20Dorchester%2C%20SC"
       }
     },
     {
@@ -733,16 +733,6 @@
       }
     },
     {
-      "game_id": "5862808",
-      "home": "Carolina Core FC",
-      "away": "Charlotte Eagles",
-      "start_time": "2027-02-07T11:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20High%20Point%2C%20NC"
-      }
-    },
-    {
       "game_id": "5863852",
       "home": "Carolina Velocity FC",
       "away": "Fox Soccer Academy Carolinas",
@@ -753,16 +743,6 @@
       }
     },
     {
-      "game_id": "5864067",
-      "home": "Charlotte Independence Soccer Club",
-      "away": "Queen City Mutiny FC",
-      "start_time": "2027-02-07T11:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
-      }
-    },
-    {
       "game_id": "5862652",
       "home": "Wake FC",
       "away": "Triangle United Soccer Association",
@@ -770,6 +750,26 @@
       "location": {
         "display": "Ting Park - Ting Park 1",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=Ting%20Park%2C%20Holly%20Springs%2C%20NC"
+      }
+    },
+    {
+      "game_id": "5864067",
+      "home": "Charlotte Independence Soccer Club",
+      "away": "Queen City Mutiny FC",
+      "start_time": "2027-02-07T14:00:00Z",
+      "location": {
+        "display": "Richard Barry Memorial Park - Field 2",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Richard%20Barry%20Memorial%20Park%2C%20Charlotte%2C%20NC"
+      }
+    },
+    {
+      "game_id": "5862808",
+      "home": "Carolina Core FC",
+      "away": "Charlotte Eagles",
+      "start_time": "2027-02-07T20:00:00Z",
+      "location": {
+        "display": "Phillips Park Soccer Complex Field #1",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Phillips%20Park%20Soccer%20Complex%2C%20High%20Point%2C%20NC"
       }
     },
     {
@@ -926,10 +926,10 @@
       "game_id": "5862178",
       "home": "Queen City Mutiny FC",
       "away": "Charlotte Independence Soccer Club",
-      "start_time": "2027-04-04T10:00:00Z",
+      "start_time": "2027-04-04T05:00:00Z",
       "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
+        "display": "Elon Park - Field 1",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Elon%20Park%2C%20Charlotte%2C%20NC"
       }
     },
     {
@@ -1053,23 +1053,13 @@
       }
     },
     {
-      "game_id": "5862964",
-      "home": "Carolina Core FC",
-      "away": "Wake FC",
-      "start_time": "2027-04-18T10:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20High%20Point%2C%20NC"
-      }
-    },
-    {
       "game_id": "5864086",
       "home": "Charlotte Independence Soccer Club",
       "away": "Triangle United Soccer Association",
-      "start_time": "2027-04-18T10:00:00Z",
+      "start_time": "2027-04-18T15:00:00Z",
       "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
+        "display": "Richard Barry Memorial Park - Field 1",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Richard%20Barry%20Memorial%20Park%2C%20Charlotte%2C%20NC"
       }
     },
     {
@@ -1080,6 +1070,16 @@
       "location": {
         "display": "Charlotte Eagles Soccer Complex - Field 3",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=Charlotte%20Eagles%20Soccer%20Complex%2C%20Charlotte%2C%20NC"
+      }
+    },
+    {
+      "game_id": "5862964",
+      "home": "Carolina Core FC",
+      "away": "Wake FC",
+      "start_time": "2027-04-18T19:00:00Z",
+      "location": {
+        "display": "Phillips Park Soccer Complex Field #1",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Phillips%20Park%20Soccer%20Complex%2C%20High%20Point%2C%20NC"
       }
     },
     {
@@ -1183,16 +1183,6 @@
       }
     },
     {
-      "game_id": "5862934",
-      "home": "Carolina Core FC",
-      "away": "Triangle United Soccer Association",
-      "start_time": "2027-05-16T10:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20High%20Point%2C%20NC"
-      }
-    },
-    {
       "game_id": "5864013",
       "home": "Charlotte Independence Soccer Club",
       "away": "Fox Soccer Academy Carolinas",
@@ -1200,6 +1190,16 @@
       "location": {
         "display": "TBD",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
+      }
+    },
+    {
+      "game_id": "5862934",
+      "home": "Carolina Core FC",
+      "away": "Triangle United Soccer Association",
+      "start_time": "2027-05-16T15:00:00Z",
+      "location": {
+        "display": "Phillips Park Soccer Complex Field #1",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Phillips%20Park%20Soccer%20Complex%2C%20High%20Point%2C%20NC"
       }
     }
   ]
