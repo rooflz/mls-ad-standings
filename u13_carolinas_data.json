@@ -695,6 +695,16 @@
       }
     },
     {
+      "game_id": "5862766",
+      "home": "Wake FC",
+      "away": "Carolina Velocity FC",
+      "start_time": "2027-02-05T22:30:00Z",
+      "location": {
+        "display": "Middle Creek Park - field 2",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Middle%20Creek%20Park%2C%20Holly%20Springs%2C%20NC"
+      }
+    },
+    {
       "game_id": "5862460",
       "home": "Triangle United Soccer Association",
       "away": "Carolina Core FC",
@@ -702,16 +712,6 @@
       "location": {
         "display": "TBD",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Chapel%20Hill%2C%20NC"
-      }
-    },
-    {
-      "game_id": "5862766",
-      "home": "Wake FC",
-      "away": "Carolina Velocity FC",
-      "start_time": "2027-02-06T11:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Holly%20Springs%2C%20NC"
       }
     },
     {
@@ -778,10 +778,10 @@
       "game_id": "5863982",
       "home": "Charlotte Independence Soccer Club",
       "away": "Lowcountry United",
-      "start_time": "2027-02-13T11:00:00Z",
+      "start_time": "2027-02-13T18:00:00Z",
       "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
+        "display": "Bailey Road Park - Field 1",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Bailey%20Road%20Park%2C%20Charlotte%2C%20NC"
       }
     },
     {
@@ -805,16 +805,6 @@
       }
     },
     {
-      "game_id": "5864939",
-      "home": "Charlotte Eagles",
-      "away": "Lowcountry United",
-      "start_time": "2027-02-14T11:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
-      }
-    },
-    {
       "game_id": "5863988",
       "home": "Charlotte Independence Soccer Club",
       "away": "Charleston SC",
@@ -825,13 +815,13 @@
       }
     },
     {
-      "game_id": "5864031",
-      "home": "Charlotte Independence Soccer Club",
-      "away": "Carolina Velocity FC",
-      "start_time": "2027-02-21T11:00:00Z",
+      "game_id": "5864939",
+      "home": "Charlotte Eagles",
+      "away": "Lowcountry United",
+      "start_time": "2027-02-14T14:00:00Z",
       "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
+        "display": "Charlotte Eagles Soccer Complex - Field 3",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Charlotte%20Eagles%20Soccer%20Complex%2C%20Charlotte%2C%20NC"
       }
     },
     {
@@ -842,6 +832,16 @@
       "location": {
         "display": "Charlotte Eagles Soccer Complex - Field 3",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=Charlotte%20Eagles%20Soccer%20Complex%2C%20Charlotte%2C%20NC"
+      }
+    },
+    {
+      "game_id": "5864031",
+      "home": "Charlotte Independence Soccer Club",
+      "away": "Carolina Velocity FC",
+      "start_time": "2027-02-21T20:00:00Z",
+      "location": {
+        "display": "Manchester Meadows - Field 1",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Manchester%20Meadows%2C%20Charlotte%2C%20NC"
       }
     },
     {
@@ -872,6 +872,16 @@
       "location": {
         "display": "Charlotte Eagles Soccer Complex - Field 1",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=Charlotte%20Eagles%20Soccer%20Complex%2C%20Charlotte%2C%20NC"
+      }
+    },
+    {
+      "game_id": "5864238",
+      "home": "Charleston SC",
+      "away": "Lowcountry United",
+      "start_time": "2027-03-06T18:00:00Z",
+      "location": {
+        "display": "TBD",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charleston%2C%20SC"
       }
     },
     {
@@ -935,23 +945,13 @@
       }
     },
     {
-      "game_id": "5864238",
-      "home": "Charleston SC",
-      "away": "Lowcountry United",
-      "start_time": "2027-04-04T10:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charleston%2C%20SC"
-      }
-    },
-    {
       "game_id": "5864583",
       "home": "Fox Soccer Academy Carolinas",
       "away": "Carolina Velocity FC",
-      "start_time": "2027-04-04T10:00:00Z",
+      "start_time": "2027-04-04T18:00:00Z",
       "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
+        "display": "Jennings Park - Field 4/Turf",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Jennings%20Park%20/Turf%2C%20Charlotte%2C%20NC"
       }
     },
     {
@@ -1028,10 +1028,10 @@
       "game_id": "5862238",
       "home": "Queen City Mutiny FC",
       "away": "Lowcountry United",
-      "start_time": "2027-04-17T10:00:00Z",
+      "start_time": "2027-04-17T17:00:00Z",
       "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
+        "display": "Elon Park - Field 2",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Elon%20Park%2C%20Charlotte%2C%20NC"
       }
     },
     {
