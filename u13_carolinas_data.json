@@ -690,8 +690,8 @@
       "away": "Charlotte Independence Soccer Club",
       "start_time": "2027-01-31T16:00:00Z",
       "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Raleigh%2C%20NC"
+        "display": "Pleasant Park - Field 3",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Pleasant%20Park%2C%20Raleigh%2C%20NC"
       }
     },
     {
@@ -885,6 +885,16 @@
       }
     },
     {
+      "game_id": "5864903",
+      "home": "Charlotte Eagles",
+      "away": "Carolina Velocity FC",
+      "start_time": "2027-03-13T16:00:00Z",
+      "location": {
+        "display": "Charlotte Eagles Soccer Complex - Field 3",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Charlotte%20Eagles%20Soccer%20Complex%2C%20Charlotte%2C%20NC"
+      }
+    },
+    {
       "game_id": "5862616",
       "home": "Triangle United Soccer Association",
       "away": "Queen City Mutiny FC",
@@ -892,16 +902,6 @@
       "location": {
         "display": "TBD",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Chapel%20Hill%2C%20NC"
-      }
-    },
-    {
-      "game_id": "5864903",
-      "home": "Charlotte Eagles",
-      "away": "Carolina Velocity FC",
-      "start_time": "2027-03-14T10:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Charlotte%2C%20NC"
       }
     },
     {
@@ -995,16 +995,6 @@
       }
     },
     {
-      "game_id": "5863768",
-      "home": "Carolina Velocity FC",
-      "away": "Wake FC",
-      "start_time": "2027-04-11T10:00:00Z",
-      "location": {
-        "display": "TBD",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=TBD%2C%20Raleigh%2C%20NC"
-      }
-    },
-    {
       "game_id": "5864214",
       "home": "Charleston SC",
       "away": "Fox Soccer Academy Carolinas",
@@ -1022,6 +1012,16 @@
       "location": {
         "display": "Bayview Soccer Complex - Field 1",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=Bayview%20Soccer%20Complex%2C%20Dorchester%2C%20SC"
+      }
+    },
+    {
+      "game_id": "5863768",
+      "home": "Carolina Velocity FC",
+      "away": "Wake FC",
+      "start_time": "2027-04-11T19:00:00Z",
+      "location": {
+        "display": "Lee County Athletic Park Field 6",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Lee%20County%20Athletic%20Park%2C%20Raleigh%2C%20NC"
       }
     },
     {
